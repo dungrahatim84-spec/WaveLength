@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | WaveLength</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="image/">
+  <link rel="stylesheet" href="video/">
+  <link rel="stylesheet" href="Pdf/">
+  <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+  <!-- HEADER -->
+
+<header class="navbar">
+  <a href="index.html" class="logo">WaveLength</a>
+
+  <div class="nav-right">
+    <nav class="nav-menu">
+      <a href="projects.html">Projects</a>
+     <a href="index.html#about">About</a>
+ <a href="index.html#contact">Contact</a>
+
+    </nav>
+
+    <!-- USER LOGO (EXTREME RIGHT) -->
+    <a class="user-logo"></a>
+  </div>
+</header>
+
+
+
+  </header>
+
+  <!-- PAGE HERO -->
+<!-- PROJECTS HERO SECTION -->
+<section class="projects-hero">
+  <div class="projects-hero-overlay">
+    <div class="projects-hero-content">
+      <h1>Embedded Systems Projects</h1>
+      <p>ESP32-based implementations and project work</p>
+    </div>
+  </div>
+</section>
+
+  <h2>ESP32 BLE Gamepad</h2>
+
+  <div class="project-content">
+
+    <!-- LEFT SIDE : MEDIA -->
+    <div class="project-media">
+
+      <!-- IMAGE -->
+      <div class="project-image ble-image"></div>
+
+      <!-- VIDEO -->
+      <div class="project-video">
+        <video class="project-video-player" controls>
+          <source src="video/ble.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+    
+<!-- BUTTONS BELOW VIDEO (CENTERED) -->
+<div class="project-buttons-center">
+  <a href="https://github.com/dungrahatim84-spec/BLE_gamepad/tree/main/BLE_gamepad"
+     target="_blank"
+     class="icon-btn github project-btn">
+    View Code
+  </a>
+
+  <a href="Pdf/ble.pdf"
+     download
+     class="about-btn project-btn">
+    Download Report
+  </a>
+</div>
+
+
+    </div>
+
+    <!-- RIGHT SIDE : TEXT -->
+    <div class="project-text">
+      <p>
+  The ESP32 BLE Gamepad is an advanced embedded systems project developed using
+  the ESP32 microcontroller and Bluetooth Low Energy (BLE) technology. This
+  project focuses on real-time wireless communication and precise input
+  processing, making it significantly more complex than basic sensor-based
+  systems.
+  <br><br>
+  The gamepad integrates dual analog joysticks and multiple push buttons, whose
+  signals are continuously read, calibrated, and mapped by the ESP32. The
+  processed input data is transmitted over BLE using Human Interface Device
+  (HID) protocols, allowing the controller to function as a wireless gamepad
+  for compatible devices.
+  <br><br>
+  The project involves handling joystick dead zones, center offset calibration,
+  stable BLE pairing, and low-latency data transmission. It demonstrates
+  advanced use of ESP32 features, including BLE stack configuration, ADC
+  handling, and real-time input synchronization.
+  <br><br>
+  FOR MORE INFORMATION DOWNLOAD THE REPORT
+</p>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="project-detail">
+  <h2>Smart Bin Project</h2>
+
+  <div class="project-content">
+
+    <!-- LEFT SIDE -->
+    <div class="project-media">
+
+      <div class="project-image smartbin-image"></div>
+
+      <div class="project-video">
+        <video class="project-video-player" controls>
+          <source src="smartbin.mp4" type="jpeg">
+        </video>
+      </div>
+
+      <!-- BUTTONS BELOW VIDEO -->
+      <div class="project-buttons-center">
+        <a href="https://github.com/dungrahatim84-spec/Smart_Dustbin-/blob/main/Automatic_Smart_Dustbin_.ino" target="_blank" class="icon-btn github project-btn">View Code</a>
+        <a href="Pdf/smart.pdf" download class="about-btn project-btn">Download Report</a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE TEXT -->
+    <div class="project-text">
+      <p>
+  The Smart Bin is a basic IoT and sensor-interfacing project implemented using
+  the ESP32 microcontroller. The primary objective of this project is to
+  demonstrate fundamental concepts of embedded systems and smart monitoring
+  using simple hardware and logical decision-making.
+  <br><br>
+  Sensors are used to detect the garbage level inside the bin, and the ESP32
+  processes this data to determine the fill status of the bin. Based on the
+  sensor readings, the system can indicate whether the bin is empty, partially
+  filled, or full.
+  <br><br>
+  Compared to the BLE Gamepad project, this system involves simpler logic and
+  communication but serves as a strong foundation for understanding ESP32
+  programming, sensor integration, and basic IoT applications. The project is
+  suitable for introducing smart automation concepts in waste management.
+  <br><br>
+  FOR MORE INFORMATION DOWNLOAD THE REPORT
+</p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-info">
+      <div>
+        <h4>Location</h4>
+        <p>Dahod, India</p>
+      </div>
+
+      <div>
+        <h4>Email</h4>
+        <p>dungrahatim84@gmail.com</p>
+      </div>
+
+      <div>
+        <h4>Phone</h4>
+        <p>+91 XXXXX XXXXX</p>
+      </div>
+    </div>
+  </section>
+
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 WaveLength | Electronics Project Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>

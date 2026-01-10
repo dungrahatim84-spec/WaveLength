@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WaveLength | Electronics Projects</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="image/">
+  <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+  <!-- HEADER -->
+  
+<header class="navbar">
+  <a href="index.html" class="logo">WaveLength</a>
+
+  <div class="nav-right">
+    <nav class="nav-menu">
+      <a href="projects.html">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+    <!-- USER LOGO (EXTREME RIGHT) -->
+    <a  class="user-logo"></a>
+  </div>
+</header>
+
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h1>Innovative Electronics Projects</h1>
+    </div>
+  </section>
+
+ <!-- HOME PROJECT SHOWCASE (SINGLE PROJECT) -->
+<section class="home-project-single">
+  <h2>Featured Project</h2>
+
+  <div class="home-project-large">
+
+    <div class="home-project-image-large">
+      <!-- ESP32 BLE Gamepad image goes here -->
+    </div>
+
+    <div class="home-project-content">
+      <h3>ESP32 BLE Gamepad</h3>
+      <p>
+        A wireless Bluetooth Low Energy gamepad built using ESP32.
+        It features dual joysticks, multiple buttons, smooth BLE
+        communication, and precise joystick calibration for gaming
+        and control applications.
+      </p>
+
+      <a href="projects.html" class="about-btn">Learn More</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT / WHO I AM -->
+<section class="about" id="about">
+  <div class="about-text">
+    <h2>Who I Am</h2>
+
+    <p>
+      I am <strong>Hatim Dungarawala</strong>, a Diploma Engineer in
+      <strong>Electronics and Communication Engineering (ECE)</strong>,
+      currently studying in the <strong>6th semester</strong>.
+      <br><br>
+      This website is my personal platform to showcase my electronics
+      projects, embedded systems work, and practical implementations
+      developed during my academic journey.
+    </p>
+
+    <div class="about-buttons">
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/hatim-dungrawala-8096a7375?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="icon-btn linkedin">
+        LinkedIn
+      </a>
+
+      <!-- Resume PDF -->
+      <a href="resume.pdf" download class="about-btn">
+        Download Resume
+      </a>
+    </div>
+  </div>
+
+  <div class="about-image">
+    <!-- Your image or workspace image -->
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-info">
+      <div>
+        <h4>Location</h4>
+        <p>Dahod, India</p>
+      </div>
+
+      <div>
+        <h4>Email</h4>
+        <p>dungrahatim84@gmail.com</p>
+      </div>
+
+      <div>
+        <h4>Phone</h4>
+        <p>+91 XXXXX XXXXX</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 WaveLength | Electronics Project Showcase</p>
+  </footer>
+
+<script src="script.js"></script>
+
+<!-- DESKTOP EXPERIENCE POPUP -->
+<div id="desktopPopup" class="desktop-popup">
+  <div class="desktop-popup-content">
+    <h3>Better Experience on Desktop</h3>
+    <p>
+      This website is best viewed on a desktop or laptop for the full
+      project showcase experience.
+    </p>
+
+    <div class="popup-buttons">
+      <button id="popupClose">Continue Anyway</button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const popup = document.getElementById("desktopPopup");
+    const closeBtn = document.getElementById("popupClose");
+
+    // Show popup only on small screens & only once
+    if (window.innerWidth < 900 && !localStorage.getItem("desktopPopupSeen")) {
+      popup.style.display = "flex";
+    }
+
+    closeBtn.addEventListener("click", () => {
+      popup.style.display = "none";
+      localStorage.setItem("desktopPopupSeen", "true");
+    });
+  });
+</script>
+
+
+</body>
+</html>
+
